@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+kafka-python
+pydantic
+loguru
+aiohttp
+python-dotenv
+pytest

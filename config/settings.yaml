@@ -1,0 +1,9 @@
+kafka:
+  brokers: localhost:9092
+  topic: events
+
+processors:
+  - type: rule
+    config:
+      keyword: "ERROR"
+      output: "log_sink"
